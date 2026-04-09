@@ -1,0 +1,11 @@
+date,product,region,sales,quantity,price
+2024-01-01,Widget A,North,1000.00,50,20.00
+2024-01-01,Widget B,South,1500.00,75,20.00
+2024-01-02,Widget A,North,1200.00,60,20.00
+2024-01-02,Widget B,East,800.00,40,20.00
+2024-01-03,Widget A,West,950.00,47,20.00
+2024-01-03,Widget B,North,1100.00,55,20.00
+2024-01-04,Widget A,South,1300.00,65,20.00
+2024-01-04,Widget B,West,900.00,45,20.00
+2024-01-05,Widget A,East,1050.00,52,20.00
+2024-01-05,Widget B,North,1250.00,62,20.00

@@ -1,0 +1,11 @@
+employee_id,name,department,salary,hire_date,performance_score
+1,Ana Silva,Sales,5000,2020-01-15,85
+2,Bruno Santos,Engineering,7500,2019-03-22,92
+3,Carlos Oliveira,Sales,5500,2021-06-10,78
+4,Diana Costa,Engineering,8000,2018-11-05,95
+5,Eduardo Lima,Marketing,6000,2020-09-18,82
+6,Fernanda Alves,Engineering,7200,2021-02-28,88
+7,George Souza,Sales,4800,2022-04-15,75
+8,Helen Rodrigues,Marketing,6200,2019-07-30,90
+9,Ivan Campos,Engineering,7800,2020-12-01,87
+10,Julia Mendes,Sales,5200,2022-01-20,80
